@@ -1,0 +1,19 @@
+Inspection record (not a runtime test)
+Original archive CRC check: PASS
+ELF archive timestamp: (2026, 12, 6, 12, 37, 2)
+ELF SHA256: 5222feec02b3ee54a21b58845888354642a5f5a5efe93e46326c29b1c37e05c4
+Source: Core/Src/main.c: ADC_CHANNEL_8, TIM2 PSC 12499, ARR 999, threshold 30.0f, queue 10, ReadTemp priority 2, ProcessTemp priority 1, MQTT_App_PublishStatus called with 0/1.
+Source: LWIP/Target/ethernetif.c: ETH_LINK_CHECK_MS 100U; EthernetRxTask priority 2.
+Source: FreeRTOSConfig.h: configUSE_PREEMPTION 1, configTICK_RATE_HZ 1000.
+Source: LWIP/App/lwip.c: IP 192.168.100.2/24.
+ELF symbol table excerpt:
+   362: 08006155   108 FUNC    LOCAL  DEFAULT    2 EthernetRxTask
+  1932: 08001681   520 FUNC    GLOBAL DEFAULT    2 vTaskProcessTemperature
+  2018: 08001525    56 FUNC    GLOBAL DEFAULT    2 HAL_TIM_PeriodElapsedCallback
+  2082: 08001999   268 FUNC    GLOBAL DEFAULT    2 MQTT_App_PublishTemperature
+  2096: 080015c5    84 FUNC    GLOBAL DEFAULT    2 ADC_To_Temperature
+  2115: 08001aa5   232 FUNC    GLOBAL DEFAULT    2 MQTT_App_PublishStatus
+  2136: 20000308     4 OBJECT  GLOBAL DEFAULT   11 ulDroppedSamples
+  2167: 080067e5   284 FUNC    GLOBAL DEFAULT    2 ethernet_link_check_state
+  2245: 08001619   104 FUNC    GLOBAL DEFAULT    2 vTaskReadTemperature
+  2254: 0800155d   104 FUNC    GLOBAL DEFAULT    2 HAL_ADC_ConvCpltCallback

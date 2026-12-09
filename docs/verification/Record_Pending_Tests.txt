@@ -1,0 +1,24 @@
+ELN0006 — supplementary evidence record
+Fill in after running the procedures in 02_Verification_and_Traceability.pdf.
+
+V06 B1 timing
+Actual consecutive TIM timestamps / differences:
+Actual consecutive PHY timestamps / differences:
+Subscriber response while both activities run:
+Evidence filename:
+Pass/Fail and reason:
+
+V07 B5 competing traffic
+Number of ping sessions / packets / reply summary:
+Initial ulDroppedSamples:
+Final ulDroppedSamples:
+Observed sample output and status during traffic:
+Observed delays or drops:
+Evidence filename:
+Pass/Fail and reason:
+
+V08 B6 interrupt trace
+ADC callback timestamps and conversion timestamps:
+Subscriber output / repeated event count:
+Evidence filename:
+Pass/Fail and reason:

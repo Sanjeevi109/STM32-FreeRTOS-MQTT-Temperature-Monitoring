@@ -1,0 +1,15 @@
+Proposed supplementary verification commands; not executed during packaging.
+V06 (Renode Monitor; one command per line before start)
+sysbus.cpu AddHook `sysbus GetSymbolAddress "HAL_TIM_PeriodElapsedCallback"` "cpu.ErrorLog('TIM @ {0}', monitor.Machine.ElapsedVirtualTime.TimeElapsed)"
+sysbus.cpu AddHook `sysbus GetSymbolAddress "ethernet_link_check_state"` "cpu.ErrorLog('PHY @ {0}', monitor.Machine.ElapsedVirtualTime.TimeElapsed)"
+
+V07 (Renode Monitor; before and after traffic)
+sysbus ReadDoubleWord `sysbus GetSymbolAddress "ulDroppedSamples"`
+V07 (two or more Windows CMD windows)
+ping -S 192.168.100.1 -n 30 -l 1000 192.168.100.2
+
+V08 (fresh Renode session before start)
+sysbus.cpu AddHook `sysbus GetSymbolAddress "HAL_ADC_ConvCpltCallback"` "cpu.ErrorLog('ADC @ {0}', monitor.Machine.ElapsedVirtualTime.TimeElapsed)"
+sysbus.cpu AddHook `sysbus GetSymbolAddress "ADC_To_Temperature"` "cpu.ErrorLog('CONVERT @ {0}', monitor.Machine.ElapsedVirtualTime.TimeElapsed)"
+
+Reference: https://renode.readthedocs.io/en/latest/basic/renode-testing-api.html

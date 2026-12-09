@@ -1,0 +1,49 @@
+Actual execution during repository packaging
+Command: python run_host_tests.py
+gcc (Debian 14.2.0-19) 14.2.0
+Unity 2.7.2; mock dependencies; no target/RTOS/network execution.
+
+/tmp/tmp7oahsug1/runner.c:43:test_init_broker_configuration:PASS
+/tmp/tmp7oahsug1/runner.c:44:test_init_allocation_failure:PASS
+/tmp/tmp7oahsug1/runner.c:45:test_init_connect_failure_allows_retry:PASS
+/tmp/tmp7oahsug1/runner.c:46:test_init_duplicate_ignored:PASS
+/tmp/tmp7oahsug1/runner.c:47:test_connection_callback_accept_and_disconnect:PASS
+/tmp/tmp7oahsug1/runner.c:48:test_connection_callback_refusal:PASS
+/tmp/tmp7oahsug1/runner.c:49:test_temperature_publish_format_and_topic:PASS
+/tmp/tmp7oahsug1/runner.c:50:test_temperature_negative:PASS
+/tmp/tmp7oahsug1/runner.c:51:test_temperature_disconnected_skips:PASS
+/tmp/tmp7oahsug1/runner.c:52:test_temperature_stale_connection_skips_unlocks:PASS
+/tmp/tmp7oahsug1/runner.c:53:test_temperature_publish_error:PASS
+/tmp/tmp7oahsug1/runner.c:54:test_temperature_oversized_payload:PASS
+/tmp/tmp7oahsug1/runner.c:55:test_status_normal_and_warning:PASS
+/tmp/tmp7oahsug1/runner.c:56:test_status_disconnected_skips:PASS
+/tmp/tmp7oahsug1/runner.c:57:test_status_stale_connection:PASS
+/tmp/tmp7oahsug1/runner.c:58:test_status_publish_failure:PASS
+/tmp/tmp7oahsug1/runner.c:59:test_timer_start_and_delete:PASS
+/tmp/tmp7oahsug1/runner.c:60:test_timer_start_failure_calls_error_handler:PASS
+/tmp/tmp7oahsug1/runner.c:61:test_timer_callback_starts_adc:PASS
+/tmp/tmp7oahsug1/runner.c:62:test_timer_callback_ignores_other_timer:PASS
+/tmp/tmp7oahsug1/runner.c:63:test_timer_callback_adc_failure_counted:PASS
+/tmp/tmp7oahsug1/runner.c:64:test_adc_callback_notifies_raw_and_yields:PASS
+/tmp/tmp7oahsug1/runner.c:65:test_adc_callback_ignores_other_adc:PASS
+/tmp/tmp7oahsug1/runner.c:66:test_adc_callback_null_task:PASS
+/tmp/tmp7oahsug1/runner.c:67:test_conversion_all_4096_inputs:PASS
+/tmp/tmp7oahsug1/runner.c:68:test_acquisition_sends_converted_sample:PASS
+/tmp/tmp7oahsug1/runner.c:69:test_acquisition_full_queue_increments_drop:PASS
+/tmp/tmp7oahsug1/runner.c:70:test_acquisition_no_notification:PASS
+/tmp/tmp7oahsug1/runner.c:71:test_processing_normal_and_exact_threshold:PASS
+/tmp/tmp7oahsug1/runner.c:72:test_processing_over_threshold:PASS
+/tmp/tmp7oahsug1/runner.c:73:test_processing_no_queue_item:PASS
+/tmp/tmp7oahsug1/runner.c:74:test_processing_uart_failure_still_publishes:PASS
+/tmp/tmp7oahsug1/runner.c:75:test_network_init_starts_lwip_and_deletes:PASS
+/tmp/tmp7oahsug1/runner.c:76:test_lwip_initialization_configures_static_interface:PASS
+/tmp/tmp7oahsug1/runner.c:77:test_lwip_add_failure:PASS
+/tmp/tmp7oahsug1/runner.c:78:test_link_callback_only_inits_mqtt_when_both_up:PASS
+/tmp/tmp7oahsug1/runner.c:79:test_ethernet_rx_callback_signals_semaphore:PASS
+/tmp/tmp7oahsug1/runner.c:80:test_ethernet_rx_callback_ignores_wrong_handle_and_null_semaphore:PASS
+/tmp/tmp7oahsug1/runner.c:81:test_ethernet_rx_task_checks_link_and_processes_input:PASS
+/tmp/tmp7oahsug1/runner.c:82:test_ethernet_rx_task_link_down_skips_input:PASS
+
+-----------------------
+40 Tests 0 Failures 0 Ignored 
+OK

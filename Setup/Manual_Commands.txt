@@ -1,0 +1,34 @@
+ELN0006 — exact copyable commands; execute in the specified terminals.
+
+[Windows Administrator CMD — only create TAP if absent]
+cd "C:\Program Files\OpenVPN\bin"
+tapctl.exe list
+tapctl.exe create --hwid root\tap0901 --name renode-tap
+netsh interface ipv4 set address name="renode-tap" static 192.168.100.1 255.255.255.0
+
+[Renode Monitor — before starting broker]
+mach create "STM32_test"
+machine LoadPlatformDescription @C:/STMX_WORKSPACE/RTOS_workspace/RTOS_temp/Renode/stm32f407_custom.repl
+sysbus LoadELF @C:/STMX_WORKSPACE/RTOS_workspace/RTOS_temp/Debug/RTOS_temp.elf
+emulation CreateTap "renode-tap" "tap"
+emulation CreateSwitch "switch"
+connector Connect host.tap switch
+connector Connect sysbus.ethernet switch
+
+[Windows CMD — broker]
+ipconfig
+cd "C:\Program Files\Mosquitto"
+mosquitto.exe -c C:\Renode_project\mosquitto_test.conf -v
+
+[Separate Windows CMD — subscriber]
+cd "C:\Program Files\Mosquitto"
+mosquitto_sub.exe -h 192.168.100.1 -p 1883 -t "#" -v
+
+[Renode Monitor — start then inject one set at a time]
+start
+sysbus.adc1 FeedSample 931 8 5
+sysbus.adc1 FeedSample 1117 8 5
+sysbus.adc1 FeedSample 993 8 5
+sysbus.adc1 FeedSample 992 8 5
+
+Wait for each set to be consumed before issuing the next command.

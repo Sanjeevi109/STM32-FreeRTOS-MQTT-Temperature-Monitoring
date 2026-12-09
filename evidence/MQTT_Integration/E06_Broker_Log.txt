@@ -1,0 +1,9 @@
+Earlier MQTT temperature-only session (user-provided broker transcript excerpt). This verifies forwarding of temperature, not the later status topic.
+
+New client connected from 192.168.100.2:52432 as STM32_Motor_Monitor (p4, c1, k60).
+1796577444: No will message specified.
+1796577444: Sending CONNACK to STM32_Motor_Monitor (0, 0)
+1796577445: Received PUBLISH from STM32_Motor_Monitor (d0, q0, r0, m0, 'motor/temperature', ... (6 bytes))
+1796577445: Sending PUBLISH to auto-A8582E37-F1F1-578A-038D-2B22EB79D33B (d0, q0, r0, m0, 'motor/temperature', ... (6 bytes))
+1796577446: Received PUBLISH from STM32_Motor_Monitor (d0, q0, r0, m0, 'motor/temperature', ... (6 bytes))
+1796577446: Sending PUBLISH to auto-A8582E37-F1F1-578A-038D-2B22EB79D33B (d0, q0, r0, m0, 'motor/temperature', ... (6 bytes))
