@@ -1,0 +1,4 @@
+using "platforms/boards/stm32f4_discovery-kit.repl"
+
+adc1: Analog.STM32_ADC @ sysbus 0x40012000
+    IRQ-> nvic@18

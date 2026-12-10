@@ -1,0 +1,18 @@
+# STM32CubeIDE generated outputs
+Firmware/RTOS_temp/Debug/
+Firmware/RTOS_temp/Release/
+**/Backup/
+# Ceedling and host test generated files
+Unit_tests/*/build/
+__pycache__/
+*.o
+*.d
+*.su
+*.cyclo
+*.out
+*.exe
+# Keep only the archived, verified-as-supplied demonstration ELF
+*.elf
+!evidence/build/RTOS_temp.elf
+.DS_Store
+Thumbs.db
